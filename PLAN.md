@@ -13,6 +13,9 @@
 
 อ้างอิง: roadmap.sh — [full-stack](https://roadmap.sh/full-stack), [frontend](https://roadmap.sh/frontend), [backend](https://roadmap.sh/backend), [html](https://roadmap.sh/html), [css](https://roadmap.sh/css), [javascript](https://roadmap.sh/javascript), [typescript](https://roadmap.sh/typescript), [react](https://roadmap.sh/react), [nodejs](https://roadmap.sh/nodejs), [sql](https://roadmap.sh/sql), [vue](https://roadmap.sh/vue)
 
+**คลังโจทย์**: roadmap.sh projects — [frontend](https://roadmap.sh/frontend/projects), [backend](https://roadmap.sh/backend/projects), [html](https://roadmap.sh/html/projects), [css](https://roadmap.sh/css/projects), [nodejs](https://roadmap.sh/nodejs/projects)
+กติกาการใช้ (ตกลง 9 ก.ค. 2026): เป็นคลังให้ครูหยิบตั้ง Exercise และโปรเจกต์เสริม optional — **ไม่แทนที่โปรเจกต์ประจำเฟส** · ครูมีอิสระดัด/ย่อ spec ให้พอดีบทเรียน (ถ้าใช้ spec เต็มและงานกินหลาย session ให้นับเป็นโปรเจกต์เสริมตามนิยาม Project ใน `CONTEXT.md`) · จับคู่เฟส: html+css → เฟส 1, frontend → เฟส 2–3, nodejs+backend → เฟส 4 — ยกเว้นโจทย์ Node CLI หยิบมาฝึก JS logic/async ในเฟส 2 ได้ โดยจำกัด Node API เฉพาะที่จำเป็น (เนื้อหา Node จริงจังยังอยู่เฟส 4) · **ห้ามดู community solutions จนกว่าทำเสร็จ + ครู review แล้ว** (ติดให้เดินบันได hint — เจตนารมณ์เดียวกับกติกาข้อ 1–2) หลัง review แนะนำให้เปิดดูเพื่อเทียบแนวทาง · ไม่ submit ขึ้น roadmap.sh (งานอยู่บน GitHub public ตามกติกาข้อ 6) · เลือกโจทย์แบบ just-in-time ตอนวางแผนละเอียดแต่ละเฟส (ตามกติกาข้อ 8)
+
 ## กติกาการเรียน (สำคัญที่สุดในไฟล์นี้)
 
 1. **โค้ดแบบฝึกหัดและโปรเจกต์ทั้งหมด นักเรียนเขียนเอง 100%** — ครู (Claude) อธิบาย โชว์ตัวอย่างประกอบบทเรียน ตั้งโจทย์ review และให้ hint ทีละขั้น แต่**ไม่เขียนเฉลยให้** ติดนานแค่ไหนก็ให้ hint เพิ่มทีละนิด
