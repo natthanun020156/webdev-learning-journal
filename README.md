@@ -8,6 +8,6 @@ This repo is a learning journal documenting my journey into frontend and backend
 - PostgreSQL
 
 ## File
-`PLAN.md` = the overall learning plan and curriculum
-`PROGRESS.md` = progress log, updated every session 
-`phase-N` = lessons and exercises for each phase
+- `PLAN.md` = the overall learning plan and curriculum
+- `PROGRESS.md` = progress log, updated every session 
+- `phase-N` = lessons and exercises for each phase
